@@ -6,7 +6,7 @@ Hi, I'm Joseph. I test web applications for security flaws, and I build tools th
 
 ## Projects
 
-<a href="https://github.com/Josephho03/AegisAI"><img src="images/aegisai.webp" alt="The AegisAI overview, with one incident open on a map of a small company" width="380" align="left" hspace="16"></a>
+<a href="https://github.com/Josephho03/AegisAI"><img src="images/aegisai.webp" alt="The AegisAI overview, with one incident open on a map of a small company" width="390" align="left"></a>
 
 ### [AegisAI](https://github.com/Josephho03/AegisAI)
 
@@ -16,7 +16,7 @@ A security console where AI suggests the repair, a person approves it, and code 
 
 <br clear="left">
 
-<a href="https://github.com/Josephho03/Detectify"><img src="images/detectify.webp" alt="The Detectify home page" width="380" align="left" hspace="16"></a>
+<a href="https://github.com/Josephho03/Detectify"><img src="images/detectify.webp" alt="The Detectify home page" width="390" align="left"></a>
 
 ### [Detectify](https://github.com/Josephho03/Detectify)
 
@@ -26,7 +26,7 @@ My final year project. It looks for signs of deepfakes in photos and videos, and
 
 <br clear="left">
 
-<a href="https://github.com/Josephho03/globelap"><img src="images/globelap.webp" alt="The Globelap home page, with a plane flying around a globe at night" width="380" align="left" hspace="16"></a>
+<a href="https://github.com/Josephho03/globelap"><img src="images/globelap.webp" alt="The Globelap home page, with a plane flying around a globe at night" width="390" align="left"></a>
 
 ### [Globelap](https://github.com/Josephho03/globelap)
 
