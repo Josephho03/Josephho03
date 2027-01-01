@@ -20,9 +20,9 @@ A security console where AI suggests the repair, a person approves it, and code 
 
 ### [Detectify](https://github.com/Josephho03/Detectify)
 
-My final year project. It looks for signs of deepfakes in photos and videos, and explains the result in plain words.
+My final year project, now rebuilt. It checks photos and videos for signs of deepfakes right in your browser, so nothing is uploaded, and explains the result in plain words.
 
-**[Open the site](https://detectify-psi.vercel.app)** · PyTorch, FastAPI, Next.js, Supabase
+**[Scan a photo](https://detectify-psi.vercel.app/detect)** · PyTorch, ONNX Runtime, Next.js, Supabase
 
 <br clear="left">
 
