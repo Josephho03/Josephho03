@@ -1,28 +1,59 @@
-# Cybersecurity Graduate
+<a href="https://josephho03.github.io"><img src="images/banner.webp" width="100%" alt="Ho Feng Sheng. I find the flaw, prove it, and check that the fix holds. A fingerprint is scanned and matched."></a>
 
-I build practical projects at the intersection of cybersecurity, AI, and software engineering. My portfolio focuses on incident response, AI security, and detection, with an emphasis on clear evidence and verifiable results.
+Hi, I'm Joseph. I test web applications for security flaws, and I build tools that check whether a fix really worked.
 
-## Featured projects
+**[Open my portfolio](https://josephho03.github.io)**: scan the fingerprint, attack a made-up app and repair it. There are seven flags hidden inside.
+
+## Projects
+
+<table>
+<tr>
+<td width="44%"><a href="https://github.com/Josephho03/AegisAI"><img src="images/aegisai.webp" alt="The AegisAI overview, with one incident open on a map of a small company"></a></td>
+<td>
 
 ### [AegisAI](https://github.com/Josephho03/AegisAI)
-An AI-assisted incident response platform. It presents evidence, proposes a response for human approval, and independently verifies recovery.
 
-[Try the recorded online demo](https://josephho03.github.io/AegisAI/)
+A security console where AI suggests the repair, a person approves it, and code checks that it worked. Launch twelve practice attacks and watch each one from break-in to recovery.
+
+**[Try the demo](https://josephho03.github.io/AegisAI/)** · Python, FastAPI, React, PostgreSQL, Docker
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Josephho03/Detectify"><img src="images/detectify.webp" alt="The Detectify home page"></a></td>
+<td>
 
 ### [Detectify](https://github.com/Josephho03/Detectify)
-An AI-powered deepfake detection platform.
+
+My final year project. It looks for signs of deepfakes in photos and videos, and explains the result in plain words.
+
+**[Open the site](https://detectify-psi.vercel.app)** · PyTorch, FastAPI, Next.js, Supabase
+
+</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Josephho03/globelap"><img src="images/globelap.webp" alt="The Globelap home page, with a plane flying around a globe at night"></a></td>
+<td>
 
 ### [Globelap](https://github.com/Josephho03/globelap)
-A browser-based travel-film creator that turns visited places into a shareable video.
 
-[Try Globelap](https://globelap.pages.dev/)
+Turns the places you visited into a travel film, made in your own browser. No app and no sign-up.
 
-## Areas of interest
+**[Make a film](https://globelap.pages.dev)** · TypeScript, React, WebGL2
 
-- Cybersecurity and incident response
-- AI security and trustworthy automation
-- Media authenticity and deepfake detection
+</td>
+</tr>
+</table>
 
-## Technologies
+## What I work with
 
-Python · TypeScript · FastAPI · React
+| | |
+|---|---|
+| **Security testing** | Burp Suite, OWASP Top 10, Postman, Nmap, Nessus, Metasploit, Wireshark |
+| **Code** | Python, TypeScript, JavaScript, SQL, React, Next.js, FastAPI, PyTorch |
+| **Systems** | Linux, Docker, PostgreSQL, Supabase, Cisco networking |
+
+## Work with me
+
+Open to work in **Singapore**, Johor Bahru and Kuala Lumpur, and I can start right away.
+Reach me on [LinkedIn](https://www.linkedin.com/in/ho-feng-sheng/) or through [my portfolio](https://josephho03.github.io/#contact).
